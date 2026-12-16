@@ -1,5 +1,5 @@
 import { Button } from "@/components/Button";
-import {ArrowRight, ChevronDown, Github, Linkedin, Twitter, Download } from "lucide-react";
+import {ArrowRight, ChevronDown, Github, Linkedin,  Download, FolderOpen } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
@@ -87,23 +87,12 @@ export const Hero = () => {
                             </span>
                         </h1>
                         <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                            Hi, I'm Pedro Machado — a software engineer specializing in
+                            Hi, I'm Ishan Khadka — a software engineer specializing in
                             React, Next.js, and TypeScript. I build scalable, performant web
                             applications that users love.
                         </p>
                     </div>
 
-                    {/* CTAs */}
-                    {/* <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-                        <a href="#contact" className="inline-flex">
-                            <Button size="lg">
-                            Contact Me <ArrowRight className="w-5 h-5" />
-                        </Button> 
-                        </a>
-                        <AnimatedBorderButton>
-                            Download CV
-                        </AnimatedBorderButton>
-                    </div> */}
                     <div className="flex flex-wrap items-center gap-4 animate-fade-in animation-delay-300">
                         <a href="#contact" className="inline-flex">
                         <Button size="lg">
@@ -120,9 +109,9 @@ export const Hero = () => {
                     <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
                         <span className="text-sm text-muted-foreground">Follow me: </span>
                         {[
-                            { icon: Github, href: "#" },
-                            { icon: Linkedin, href: "#" },
-                            { icon: Twitter, href: "#" },
+                            { icon: Github, href: "https://github.com/ishan-kdk" },
+                            { icon: Linkedin, href: "https://www.linkedin.com/in/ishan-khadka-8398a4199/" },
+                            { icon: FolderOpen, href: "https://drive.google.com/drive/folders/1sR0YnFQCzpk7GLtS6Pm5lhAVYpcczjW-?usp=sharing" },
                         ].map((social, idx) => (
                             <a
                             key={idx}
